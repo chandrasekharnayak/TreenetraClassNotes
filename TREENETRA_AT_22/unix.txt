@@ -1,0 +1,318 @@
+Unix/Linux
+----------
+class :-1
+---------
+
+1. what is os?
+that lets all the other software on a computer talk to the hardware and handel it.
+
+1.resource management :- CPU , cpu time-slicing, memory allocation, I/O bound
+2.Process isolation & security :- Each application is independed, and run in a isolation chamber, keeps one
+			program from tramping another.
+
+3.Common services and APIs:- file system handel, folder/directories handel. networking, user intercae and device driver
+
+
+
+What is Virtual Machine?
+A virtual machine is a  s/w defined computer that acts like read hardware-CPU,RAM,ROM,disk, netwrok cards
+while actually sharing the physical host's resource
+
+
+3.What is a server?
+
+1.H/w server:- A computer- aften rack-mounted, error-correction, RAM, redundant power- designed to run constantly and service many clients
+
+
+2.S/w server:- Any program(or the machine running) taht servers something overa netwrok.
+
+
+
+class:-2
+---------
+what is unix?
+
+Unix is os.its runing in hardware system, run in VM and server.
+
+1.Unix began at AT&T bell labs in 1969 and become the ancestor of many modern os familes.
+2.Unix is command line interpeter (cmd), they just understand commands only.
+3.AIX,HP-UX,Solaris
+4.sh
+
+
+
+what is linux?
+1.In 1991 Linus Travold buuild a software name is Linux. Linux is not unix code, its a unix-like kernel.
+A typecial 'Linux distributaion' bundles that kenel with GNU user-land tools and packages.
+
+2.ubuntu,Kali, Debian, Fedora, redhat,Alpine,Arch, RHEL
+
+
+what is windows?
+
+It is first GUI design, Windows NT arch (1993) replaced the DOS underpinings; modern versions share an
+ NT kernel. But some recent release include a full Powershell and WSL(window subsyetm for linux) for
+ command-line .
+
+
+Linux Env:-
+----------
+
+Unix shell
+
+Shell :- It is a cLI that translate user commands into kernel instrction
+
+sh (Bourne shell) :- original shell, simple and lightweight
+bash (Bourne again shell)  :- enhance version of sh, linux
+ksh (korn shell) :- combine feature sh,csh, unix scrpting
+csh( C shell)
+zsh ( z shell)
+
+
+class:-3 and 4
+---------------------------
+File and Directories(Folders)
+~ :- root
+
+1.mkdir :- create the directory
+2.cd :- change directory
+3.cd .. :- back to previous directory
+4.touch :- create a empty file
+5.cat :- to check the file content
+5.cp :- copy the file in local machine
+           cp <src> <dst>
+
+6.scp :- local to server copy and server to server copy.
+
+7.mv :- mv used for rename and move both
+        mv <src> <dsc>
+
+8.rm file name :- remove the file. both empty and non-empty file.
+
+9.rmdir foldername :- remove the empty directory only.
+
+10. rm -r  foldername :- recursive folder delete, when a folder have some data like ,any file and folder, then in this case rmdir is not working
+                       so that we are using rm -r to delete the recursive folder.
+
+
+How to write some data in file ?
+File Editor :- doing the CRUD(create,read,update,delete), manipulation operation in a file
+
+1.vi
+
+   open a file with vi editor
+            vi filename
+            i :- insert
+            esc :- cancel insert
+            :wq! :- save file's content
+            :q!  :- not save file's content
+2.sed
+3.nano
+
+
+class-5---------------------
+ls use type
+
+ls -a :- show file with hidden files and directory
+ls -lrt /ls -ltr :- show all the details of a file.
+ls -R :- Recursive file
+ls -t :- sort file and directory
+
+
+View the file content:-
+-----------------------
+cat :- display entire contents
+more :- display data on screen only, use the  keyboard arrow for up and down
+less :- open the file, show data, for the navigation purpose.
+
+View the top and buttom lines of the file.
+-------------------------------------------
+
+head :- show the first(10lines) from the top of the file:- by default 10.
+        head file_name
+        head -n number file_name
+
+tail :- dhow the last(10lines) from the buttom of the file.:- by default 10.
+        tail file_name
+        tail -n number file_name
+
+
+how to use the root user and sudo:-
+----------------------------------
+
+sudo :- Run any command with superuser
+sudo -i :- start a root shell(child window)
+sudo reboot :- reboot the system
+sudo apt update :- update the list of avl package
+sudo apt list --upgradable (list all the package,which are recent updated)
+sudo apt install package_name :- install application in ubuntu system
+apt search package_name:- check the install package is avl or not.
+
+----------class 6---------------
+file and directory permission :- chown, chmod
+------------------------------------------------
+
+total 20
+(Permission)    sub	(group)				(user)				Storage    Month   Date		Time
+drwxr-xr-x 		2 treenetra_education treenetra_education 		4096 	Jul 	18		07:20 Folder3
+drwxr-xr-x 		2 treenetra_education treenetra_education 		4096 	Jul 	18		07:20 Folder2
+-rw-r--r-- 		1 treenetra_education treenetra_education 		   0 	Jul 	18 		07:24 file3
+drwxr-xr-x 		2 treenetra_education treenetra_education 		4096 	Jul 	18 		07:40 Folder1
+-rw-r--r-- 		1 treenetra_education treenetra_education 		5247 	Jul 	22 		07:26 file1
+
+d:-  directory
+- :- file
+1st part :- owner permission
+2nd part -:- group permission
+3rd part :- other permission
+
+File Permission Values (Octal/Numeric representation)
+
+Symbolic					Octal/Numeric							Meaning
+---								0									No Permission
+--x								1									execute only
+-w-								2									write only
+-wx								3									write+execute
+r--								4									read only
+r-x								5									read+execute
+rw-								6									read+write
+rwx								7									read+write+execute
+
+
+chmod :- change mod(directory, file)
+syntax:-
+-------
+
+chmod permission_number file_name
+chmod 777 file1
+
+
+
+chown :- (change owner)
+
+chwon username file/folder :- userpermission
+chown :username file/folder :- group permmsion
+chdonw owner:group file/folder
+
+
+
+how to create a owner:-?
+sudo su :- provide the roor access
+sudo adduser user_name :- its create the user
+	provide the password.
+
+how many users are avl :- who | wc -l
+
+
+Serching and Finding the Files/Directory:-
+---------------------------------
+find :- search the file and directory(name, type,size, modification time)
+
+syntax:-
+
+find [path] [option] [expression]
+
+find . -name "file1"
+find Folder1 -name "file1'
+
+find the file with extension
+-----------------------------
+find path -type f -name '*.py'
+find . -type f -name '*.py'
+
+
+empty directory
+------------
+find . -type d -empty
+
+last 2days modification
+------------------------
+find . -mtime -2
+
+
+To check how to find use as per size for both folder and files?
+
+--------------- 7-------------------------------------------
+grep :- file pattern search
+    searches within the content of files (not file name) for matching pattern
+
+syntax:-
+    grep "pattern" file_name
+
+recusive check
+    grep -r "ERROR" *.log
+
+case insensitive
+    grep -i "error" filename
+
+
+| :- pipe , merge the two commands
+
+find Folder1 -type f -name "a.log" | grep "ERROR"  a.log
+
+find . -name "res.log" | grep -i "error" res.log
+
+class -9
+sed  :- modification the file content (CRUD)
+stream editior, it reads a text stream( from file or input),
+process it and output the modified text
+
+
+modification of a file
+delete lines
+insert lines
+update and modify the files , line by line
+
+Note :- it doesnot change the oroginal file unless use explicit( -i).
+
+syntax
+------
+sed [option] 'command' file_name.
+
+1.if you want read the content of all the in a file.
+
+sed '' file_name
+
+2.delete lines(d)
+    delete the specific lines
+
+    sed '2d' testing_file (show)
+    sed -i '2d' testing_file (physically change)
+
+    delete a range of lines(5 to 10)
+    sed '5,10d' testing_file
+
+    delete lines that match the pattern
+    sed '/testing/d' testing_file
+
+
+delete lines that match the pattern
+    sed '/testing/d' testing_file
+
+
+3.Replace or substitute(s):-
+	sed 's/testing/quality/' testing_file
+
+4.Print the specific line (-n, p)
+
+sed -n '3p' testing_file
+sed -n '3,6p' testing_file
+
+5.Insert a line.(i,a)
+
+before the line and after the line
+
+
+insert a line before line 3(i:- before)
+
+sed -i '3i\TREENETRA EDUCATION OF S/W TRAINING & TECHNOLOGY' testing_file
+
+after a line(a:-after)
+
+sed -i '5a\TREENETRA EDUCATION OF S/W TRAINING & TECHNOLOGY' testing_file
+
+
+
+
+
+

@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Alice",
+    "dob": "1990-01-01",
+    "gender": "Female",
+    "contact": "9876543210",
+    "address": "123 Health St",
+    "insurance_id": "INS123"
+  },
+  {
+    "name": "Bob",
+    "dob": "1985-06-15",
+    "gender": "Male",
+    "contact": "9123456780",
+    "address": "456 Clinic Rd"
+  }
+]

@@ -1,0 +1,92 @@
+
+what is module?
+
+module is nothing but , its just a python file
+
+python file have to capable to import other file variable,function and class
+
+what is import?
+
+import is a keyword in python, its capable to import others module function,variable and class , into the current module
+
+why import is needed?
+coz code reusability
+
+
+types of import?
+
+1.import module_name
+2.import module1,modul2,module3....
+3.import module_name as m
+4.from module_name import use
+5.from module_name import f1,f2
+
+
+from selenium.webdriver.common.by import By
+
+
+
+
+
+
+types of module?
+inbulit module
+user define module
+
+
+.py
+
+
+    variable-- data
+    function--- data
+    class--- data
+
+
+compiler
+interpeter-- line by line
+0 1
+
+Cpython --- convert , .pyc--bytecode 0 1---- machine
+
+C++ and perl
+
+what is packages?
+packages is nothing but , just directory to use store the modules.
+but packages must a python file, name is __init__
+
+_x = private
+__x = protected
+
+
+types of packages?
+there are 3 types of packages.
+
+1.inbuilt packages
+2.user define
+3.Lib, (outsourcing lib)
+
+
+selenium
+playwright
+cypress
+npm
+pytest
+robot
+pandas
+numpy
+subprocess
+
+65K+
+
+module
+-----------
+os
+math
+sys
+random
+faker
+time
+datetime
+
+
+pip :- Python installer packages

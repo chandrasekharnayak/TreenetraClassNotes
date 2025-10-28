@@ -1,0 +1,63 @@
+Unit --- each module
+integration ------ merge with all module and stability check
+system ----------------- full application test ---- (functional and non-functional)
+uat---- run the client server, test with clinet
+
+------------------------------------------------------------
+functional tester --- in a real time application
+
+UI / web app test --- MT and AT (Selenium, Playwright)
+API testing ----- MT and AT
+Database Testing ---- MT and AT
+ETL testing ------- MT and AT
+
+Selenium :- webdriver based application, who is automate UI based application
+
+Webdriver :- webdriver is interface who is provide the functionality to communicate with application on varoius env.
+
+URL or URI :- this is the key connection to a application --- API gateway path.(req and res)
+
+Playwright(MS) :- playwright all automate the UI based application based on browser interaction.
+
+
+What is Playwright?
+
+Playwright is an open-source end to end automation tool, developed by MS that allows you to automate web applications.
+
+> Browser support :- Chromium,Firefox and webkit(ios)
+> Language :- Python, Java, JS/TS and C#
+> cross platform testing :- windows,linux, macos.
+> Multiple device :- support mobile app and table view amulation.
+> Modern features :- Handels single page app, shadow dom, iframe network mocking.
+
+
+
+
+Selenium                            vs                     Plawright
+2004                                                        2020
+SeleniumHQ                                                  MS
+Java,Python,C#,Ruby,Js                                      Java,Py,TS/JS,C#
+All major web browser support via web driver                Chromium,Firefox, webkit(bulit-in)
+slower(uses webdriver protocol)                             Faster(direct browser control via DevTools)
+wait :- Manul wait                                          wait :- auto-wait mech.
+Large community                                             now its growing
+                                                            its support ai based testing.
+
+cmd
+---
+
+pip install playwright
+playwright install
+
+
+4
+
+1-  manul testing :- ETL testing
+3 -- 2 selenium with API (2 years)
+1 --- 1 playwright with ETL automation
+
+4 ---- 2
+
+2----- Automation ----
+6 month - selenium
+1.5 -- playwright  ---- api data validation and ETL pipeline

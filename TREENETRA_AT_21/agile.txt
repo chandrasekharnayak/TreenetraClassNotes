@@ -1,0 +1,89 @@
+1.In agile every work should separated and segreggated
+2.
+
+
+100%
+
+2% -- 50
+2%   2% 2%  2%  2%
+
+10%--- --- two week --- 1 realease
+100%  -- 10 month-- maintance
+
+
+3
+
+SRS
+    RTM
+        Test Senario
+            Test Cases
+                Env setup
+                    Test scripts
+                        Test excution
+whatsapp
+    message
+        text--------  two part --- 1   ,  2   smoke  --- unit--- int  --- sanity  ----- release --- prod
+        image                                 smoke  --- unit--- int  --- sanity    ---- regression(text,image)--- release
+        video                                 smoke  --- unit--- int  --- sanity    ---- regression(text,image,video)--- release
+        gif
+        location
+        poll
+        event
+        Catalogue
+        contact
+        camera--- access
+        voice
+        emojis                --------------------------- 12months
+        avtar--- smoke --- unit --- int --- sanity
+
+
+audio
+    single audio call
+    group audio call
+video call
+    single video call
+    group video call
+
+
+Flexibity and adapability
+Contineous Feedback
+Collabation and teamwork
+Incremenatl delivery of producrs
+Customer-centric development
+provide thw details documents
+
+
+types of agile
+
+Scrum
+    Scrum is agile framework that strctures work into short cycles called sprints.(usually 1-4 week)
+    key roles:-
+        Product owner:- Manges product vision, priorites of work and backlog
+        Scrum master :- Facilities process,
+        Development
+
+    Artifacts
+        product backlog :-
+        Spriny backlog   :-
+        Increment
+Kanban
+    Visualizes workflow to limit work-in-progress and maximize efficiency
+Lean
+Extreme programming(Xp)
+Crystal
+Feature Driven development (FDD)
+Dynamic Systems Development method
+
+meeting. (ceremonies)
+
+
+jira
+
+Module and Packages
+File Handeling
+Oops.
+Exception handeling
+Multhreading and Multiprocessing
+
+ETL- Automation
+Pandas

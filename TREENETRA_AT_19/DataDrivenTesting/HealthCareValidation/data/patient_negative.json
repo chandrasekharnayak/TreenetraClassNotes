@@ -1,0 +1,31 @@
+[
+  {
+    "name": "",
+    "dob": "1980-05-05",
+    "gender": "Male",
+    "contact": "9123456780",
+    "address": "Test Road"
+  },
+  {
+    "name": "Charlie",
+    "dob": "",
+    "gender": "Male",
+    "contact": "9123456780",
+    "address": "Test Road"
+  },
+  {
+    "name": "Daisy",
+    "dob": "1977-12-12",
+    "gender": "Unknown",
+    "contact": "9999999999",
+    "address": "Somewhere"
+  },
+  {
+    "name": "Eve",
+    "dob": "2000-01-01",
+    "gender": "Female",
+    "contact": "9888888888",
+    "address": "Another place",
+    "insurance_id": ""
+  }
+]

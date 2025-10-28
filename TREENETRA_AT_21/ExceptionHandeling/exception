@@ -1,0 +1,22 @@
+
+user ---- programming ------> C/I -------->CPU core
+SyntaxError
+    ''' if a programmer is not follow the rules and regulation of the program, program
+    returns SyntaxError.
+
+     its not possibale to handel the SyntaxError, istead of handel we will modify our code.
+     '''
+
+Run Time Error:- Logical Error
+
+What is Exception :-
+
+Exception is a unwanted event during the run time.It will distrube  flow of program.
+Python is a interpeter so that , it will execute the rum time code line by line
+if in the code , any kind of logical issues raise the Exception.
+
+
+What is Exception Handeling?
+
+BASE E
+

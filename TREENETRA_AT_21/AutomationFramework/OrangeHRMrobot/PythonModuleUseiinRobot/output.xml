@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.4 on win32)" generated="2025-10-15T08:21:07.049507" rpa="false" schemaversion="5">
+<suite id="s1" name="Math Test" source="D:\TREENETRACLASSNOTES\TREENETRA_AT_21\AutomationFramework\OrangeHRMrobot\PythonModuleUseiinRobot\math_test.robot">
+<test id="s1-t1" name="Addition Test" line="6">
+<kw name="Add 10">
+<msg time="2025-10-15T08:21:07.132662" level="FAIL">No keyword with name 'Add 10' found. Did you mean:
+    Math.Add</msg>
+<var>${result}</var>
+<arg>5</arg>
+<status status="FAIL" start="2025-10-15T08:21:07.132548" elapsed="0.000272">No keyword with name 'Add 10' found. Did you mean:
+    Math.Add</status>
+</kw>
+<kw name="Should Be Equal As Numbers" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>15</arg>
+<doc>Fails if objects are unequal after converting them to real numbers.</doc>
+<status status="NOT RUN" start="2025-10-15T08:21:07.134518" elapsed="0.000092"/>
+</kw>
+<status status="FAIL" start="2025-10-15T08:21:07.130473" elapsed="0.004837">No keyword with name 'Add 10' found. Did you mean:
+    Math.Add</status>
+</test>
+<test id="s1-t2" name="Substraction Test" line="10">
+<kw name="Sub 10">
+<msg time="2025-10-15T08:21:07.139834" level="FAIL">No keyword with name 'Sub 10' found. Did you mean:
+    Math.Sub</msg>
+<var>${result}</var>
+<arg>5</arg>
+<status status="FAIL" start="2025-10-15T08:21:07.139768" elapsed="0.000155">No keyword with name 'Sub 10' found. Did you mean:
+    Math.Sub</status>
+</kw>
+<kw name="Should Be Equal As Numbers" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>5</arg>
+<doc>Fails if objects are unequal after converting them to real numbers.</doc>
+<status status="NOT RUN" start="2025-10-15T08:21:07.140399" elapsed="0.000115"/>
+</kw>
+<status status="FAIL" start="2025-10-15T08:21:07.136045" elapsed="0.004994">No keyword with name 'Sub 10' found. Did you mean:
+    Math.Sub</status>
+</test>
+<test id="s1-t3" name="Muliplication Test" line="14">
+<kw name="Mul 4">
+<msg time="2025-10-15T08:21:07.142812" level="FAIL">No keyword with name 'Mul 4' found. Did you mean:
+    Math.Mul</msg>
+<var>${result}</var>
+<arg>5</arg>
+<status status="FAIL" start="2025-10-15T08:21:07.142757" elapsed="0.000121">No keyword with name 'Mul 4' found. Did you mean:
+    Math.Mul</status>
+</kw>
+<kw name="Should Be Equal As Numbers" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>20</arg>
+<doc>Fails if objects are unequal after converting them to real numbers.</doc>
+<status status="NOT RUN" start="2025-10-15T08:21:07.144200" elapsed="0.000043"/>
+</kw>
+<status status="FAIL" start="2025-10-15T08:21:07.141807" elapsed="0.003532">No keyword with name 'Mul 4' found. Did you mean:
+    Math.Mul</status>
+</test>
+<test id="s1-t4" name="Division Test" line="18">
+<kw name="Div 10">
+<msg time="2025-10-15T08:21:07.147340" level="FAIL">No keyword with name 'Div 10' found. Did you mean:
+    Math.Div</msg>
+<var>${result}</var>
+<arg>2</arg>
+<status status="FAIL" start="2025-10-15T08:21:07.147282" elapsed="0.000124">No keyword with name 'Div 10' found. Did you mean:
+    Math.Div</status>
+</kw>
+<kw name="Should Be Equal As Numbers" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>5.0</arg>
+<doc>Fails if objects are unequal after converting them to real numbers.</doc>
+<status status="NOT RUN" start="2025-10-15T08:21:07.147831" elapsed="0.000048"/>
+</kw>
+<status status="FAIL" start="2025-10-15T08:21:07.146149" elapsed="0.002250">No keyword with name 'Div 10' found. Did you mean:
+    Math.Div</status>
+</test>
+<test id="s1-t5" name="Division By Zero Test" line="22">
+<kw name="Div 10 0">
+<msg time="2025-10-15T08:21:07.150658" level="FAIL">No keyword with name 'Div 10 0' found. Did you try using keyword 'Math.Div' and forgot to use enough whitespace between keyword and arguments?</msg>
+<var>${result}</var>
+<status status="FAIL" start="2025-10-15T08:21:07.150615" elapsed="0.000100">No keyword with name 'Div 10 0' found. Did you try using keyword 'Math.Div' and forgot to use enough whitespace between keyword and arguments?</status>
+</kw>
+<kw name="Should Be Equal As Numbers" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>Error</arg>
+<doc>Fails if objects are unequal after converting them to real numbers.</doc>
+<status status="NOT RUN" start="2025-10-15T08:21:07.151073" elapsed="0.000033"/>
+</kw>
+<status status="FAIL" start="2025-10-15T08:21:07.149531" elapsed="0.001925">No keyword with name 'Div 10 0' found. Did you try using keyword 'Math.Div' and forgot to use enough whitespace between keyword and arguments?</status>
+</test>
+<status status="FAIL" start="2025-10-15T08:21:07.052359" elapsed="0.105719"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="5" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Math Test" id="s1" pass="0" fail="5" skip="0">Math Test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

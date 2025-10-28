@@ -1,0 +1,26 @@
+[
+  {
+    "name": "soumya",
+    "dob": "1999-01-01",
+    "gender": "Male",
+    "contact": "999999999",
+    "address": "bhubaneswar",
+    "insurance_id": "INS123"
+  },
+  {
+    "name": "",
+    "dob": "1999-01-01",
+    "gender": "Male",
+    "contact": "999999999",
+    "address": "bhubaneswar"
+
+  },
+  {
+    "name": "Atul",
+    "dob": "1999-01-01",
+    "gender": "Male",
+    "contact": "999999999",
+    "address": "bhubaneswar"
+
+  }
+]

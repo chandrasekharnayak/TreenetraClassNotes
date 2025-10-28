@@ -1,0 +1,28 @@
+where we can store the bytes data, know as a file.
+
+there are two types
+
+text file:- .txt, .xlsx, .csv, .sql, .json, .xml, .yml
+
+binary file.:- mucis and videos and animated file and images
+.mp3, jpeg, jpg,png, mp4, gif
+
+file --- data storeing area
+
+CRUD
+
+read --- read the conetent of the file, but file creation is not possiable.if file is not avl, then its return FileNotFoundError.
+write --- write the data in a file, but it overide the data.but if file is not present it will create a new file.
+append---- write the data in a file, but not not overide,but if file is not present it will create a new file.
+
+
+how to read file,
+differnt ways to read a file.
+json
+connect to db
+
+with statement:-
+
+with is a keyword in python, it will take care a file opening and closing,
+with help of with no need to close the spoecially.
+with the help of with we can handel muiltiple files in a single time.

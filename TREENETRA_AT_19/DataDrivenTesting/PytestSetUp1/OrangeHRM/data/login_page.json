@@ -1,0 +1,28 @@
+{
+  "valid_credentials": [
+    {
+      "username": "Admin",
+      "password": "admin123"
+    }
+  ],
+  "invalid_credentials": [
+    {
+      "username": "wronguser",
+      "password": "admin123"
+    },
+    {
+      "username": "Admin",
+      "password": "wrongpass"
+    }],
+  "field_required": [
+
+    {
+      "username": "",
+      "password": "admin123"
+    },
+    {
+      "username": "",
+      "password": ""
+    }
+  ]
+}

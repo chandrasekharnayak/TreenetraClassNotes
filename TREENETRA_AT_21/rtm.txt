@@ -1,0 +1,15 @@
+RTM (Requirement Tracebility Matrix)
+Documents links requirements to test cases
+ensuiring complete test coverage .
+
+    which test cases cover with req
+    if all features are tested
+    whether all client expections are validated
+
+Purpose
+    Ensure 1oo% test coverage
+    Track test status(pass/fail/in progress)
+    Track defect impact analysis if a requirement changes
+    Trace defects back to requirements
+    Provide transaprency to stack holder.
+

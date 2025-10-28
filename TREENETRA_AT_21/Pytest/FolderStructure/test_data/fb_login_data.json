@@ -1,0 +1,12 @@
+[
+  {
+    "email": "Admin",
+    "password": "admin123",
+    "expected": "positive"
+  },
+  {
+    "email": "pa@gmail.com",
+    "password": "wrongpassword",
+    "expected": "Negetive"
+  }
+]

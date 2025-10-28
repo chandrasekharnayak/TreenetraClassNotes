@@ -1,0 +1,20 @@
+I/O bound :- Multithreding
+
+
+
+
+CPU Bound :- multiprocessing
+
+
+| | | | | | ||
+
+
+python GIL :- Global interpeter lock
+
+bytecode at a time.
+
+CPU-heavy task
+
+ I/O bound operation
+
+var = 10
